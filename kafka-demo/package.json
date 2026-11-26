@@ -1,0 +1,17 @@
+{
+  "name": "kafka-demo",
+  "version": "1.0.0",
+  "description": "Learn Kafka: Express producer -> Kafka broker -> consumers -> Postgres",
+  "main": "src/server.js",
+  "scripts": {
+    "setup": "node src/setup.js",
+    "server": "node src/server.js",
+    "consumer": "node src/consumer.js",
+    "notifier": "node src/notifier.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "kafkajs": "^2.2.4",
+    "pg": "^8.13.1"
+  }
+}
